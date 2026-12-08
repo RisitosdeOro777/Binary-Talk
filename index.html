@@ -1,1 +1,85 @@
-<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090d"><title>Binary Talk</title><link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body><header><a class="brand" href="#"><img src="assets/logo.svg" alt="">binary<span>talk</span><b>.</b></a><small>● YOUR WORDS, RECODED</small></header><main><section class="intro"><small>01 / THE LANGUAGE OF MACHINES</small><h1>Say it in <em>binary.</em></h1><p>Every message has another side. Turn your words into 0s and 1s — or bring binary back to life.</p><div class="bits">01001000 01000101 01001100 01001100 01001111</div></section><section class="converter"><div class="heading"><div><small>THE CONVERTER</small><h2>Choose your direction</h2></div><nav><button id="text-mode" class="active">TEXT → BINARY</button><button id="binary-mode">BINARY → TEXT</button></nav></div><div class="workspace"><section class="panel"><label id="source-label" for="source">YOUR MESSAGE</label><textarea id="source" placeholder="Type something here..."></textarea><footer><span id="hint">Letters, numbers, symbols & emojis supported</span><span id="count">0 characters</span></footer></section><div class="arrow">↓<small>CONVERT</small></div><section class="panel output"><label id="result-label" for="result">BINARY OUTPUT</label><textarea id="result" readonly placeholder="Your result will appear here..."></textarea><footer><span>UTF-8 · 8 bits per byte</span><span id="bits-count">0 bits</span></footer></section></div><div class="actions"><button class="primary" id="convert">Convert to binary ↗</button><div><button id="copy" disabled>▢ Copy result</button><button id="swap">⇄ Swap</button><button id="clear">× Clear</button></div></div><p id="status" role="status"></p></section><aside><strong>0101</strong><p><b>Small bits. Big meaning.</b><br>UTF-8 support for accents, ñ, punctuation and emojis.</p></aside></main><footer class="site-footer"><span>© 2026 BINARY TALK</span><span>MADE FOR THE CURIOUS ✳</span><a href="https://github.com/RisitosdeOro777/Binary-Talk">VIEW SOURCE ↗</a></footer></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <title>Binary Talk | Texto a binario</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#"><img src="assets/logo.svg" alt="">binary<span>talk</span><b>.</b></a>
+    <small>● TEXTO Y CÓDIGO BINARIO</small>
+  </header>
+
+  <main>
+    <section class="intro">
+      <small>01 / UN IDIOMA DIFERENTE</small>
+      <h1>De palabras a <em>binario.</em></h1>
+      <p>Escribe algo y conviértelo en ceros y unos. También puedes hacer el proceso al revés y recuperar el mensaje.</p>
+      <div class="bits">01001000 01001111 01001100 01000001</div>
+    </section>
+
+    <section class="converter">
+      <div class="heading">
+        <div>
+          <small>CONVERSOR</small>
+          <h2>¿Qué quieres convertir?</h2>
+        </div>
+        <nav>
+          <button id="text-mode" class="active">TEXTO → BINARIO</button>
+          <button id="binary-mode">BINARIO → TEXTO</button>
+        </nav>
+      </div>
+
+      <div class="workspace">
+        <section class="panel">
+          <label id="source-label" for="source">TU MENSAJE</label>
+          <textarea id="source" placeholder="Escribe aquí..."></textarea>
+          <footer>
+            <span id="hint">Puedes usar letras, números, símbolos y emojis</span>
+            <span id="count">0 caracteres</span>
+          </footer>
+        </section>
+
+        <div class="arrow">↓<small>CONVERTIR</small></div>
+
+        <section class="panel output">
+          <label id="result-label" for="result">RESULTADO EN BINARIO</label>
+          <textarea id="result" readonly placeholder="Aquí aparecerá el resultado..."></textarea>
+          <footer>
+            <span>UTF-8 · 8 bits por grupo</span>
+            <span id="bits-count">0 bits</span>
+          </footer>
+        </section>
+      </div>
+
+      <div class="actions">
+        <button class="primary" id="convert">Convertir a binario ↗</button>
+        <div>
+          <button id="copy" disabled>▢ Copiar resultado</button>
+          <button id="swap">⇄ Intercambiar</button>
+          <button id="clear">× Limpiar</button>
+        </div>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+
+    <aside>
+      <strong>0101</strong>
+      <p><b>Todo empieza con 0 y 1.</b><br>También funciona con tildes, ñ, signos y emojis.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 BINARY TALK</span>
+    <span>HECHO PARA PRACTICAR ✳</span>
+    <a href="https://github.com/RisitosdeOro777/Binary-Talk">VER CÓDIGO ↗</a>
+  </footer>
+</body>
+</html>
